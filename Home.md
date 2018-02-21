@@ -1,14 +1,14 @@
 <h1>NaTron</h1>
 
-NaTron is a web driven geo-database application holding and managing ecological data collection for the Natural History museum of Trondheim at NTNU-VM. https://natron.vm.ntnu.no/datacollection/.
+NaTron is a web driven geo-database application holding and managing ecological data collection for the Natural History museum of Trondheim at NTNU-VM. [https://natron.vm.ntnu.no/datacollection/](https://natron.vm.ntnu.no/datacollection/).
 
 <h2>Plattform and program installation</h2>
   <h3>Database server</h3>Ubuntu 16.04.3 LTS (GNU/Linux 4.4.0-101-generic x86_64)
     <h4>Postgresql (9.6.4, server 9.5.10)</h4> https://www.postgresql.org/
     <h4>Extensions</h4>
       <ul>
-          <li>postgis 2.2.2 http://postgis.net/. Enables geographical and geometrical process.</li>
-          <li>plpythonu https://www.postgresql.org/docs/9.1/static/plpython.html. Enables procedural programmering in python language.</li>
+          <li>postgis 2.2.2 [http://postgis.net/](http://postgis.net/). Enables geographical and geometrical process.</li>
+          <li>plpythonu [https://www.postgresql.org/docs/9.1/static/plpython.html](https://www.postgresql.org/docs/9.1/static/plpython.html). Enables procedural programmering in python language.</li>
           <li>plpgsql 1.0. Enables procedural programmering in PL/pgSQL language.</li>
           <li>uuid-ossp 1.0. Enables uuid generator</li>
           <li>mgrs 1.3.5 https://pypi.python.org/pypi/mgrs. Enables geographical coordinate convertion between metric and geodesic, the program requiers plpythonu installation</li>
