@@ -51,6 +51,6 @@ NaTron is a web driven geo-database application holding and managing ecological 
     <li>Visual Studio 15</li></ul>
 <h2>Database</h2>
 <h3>Model and architecture</h3>
-See https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/ for interactive database diagram.
+See <a href="https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/">https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/</a> for interactive database diagram.
 <h2>Application</h2>
 <h3>Scoping</h3>
