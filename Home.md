@@ -7,12 +7,13 @@ NaTron is a web driven geo-database application holding and managing ecological 
     <h4>Postgresql (9.6.4, server 9.5.10)</h4> <a href="https://www.postgresql.org/" target="natron_doc">https://www.postgresql.org/</a>
     <h4>Extensions</h4>
       <ul>
-          <li>postgis 2.2.2 <a href="http://postgis.net/">http://postgis.net/</a>. Enables geographical and geometrical process.</li>
-          <li>plpythonu <a href="https://www.postgresql.org/docs/9.1/static/plpython.html">https://www.postgresql.org/docs/9.1/static/plpython.html</a>. Enables procedural programmering in python language.</li>
-          <li>plpgsql 1.0. Enables procedural programmering in PL/pgSQL language.</li>
+          <li>postgis 2.2.2 <a href="http://postgis.net/">http://postgis.net/</a>. Enables geographical and geometrical process in SQL.</li>
+          <li>plpythonu <a href="https://www.postgresql.org/docs/9.1/static/plpython.html">https://www.postgresql.org/docs/9.1/static/plpython.html</a>. Enables procedural programming in python language.</li>
+          <li>plpgsql 1.0. Enables procedural programming in PL/pgSQL language.</li>
           <li>uuid-ossp 1.0. Enables uuid generator</li>
-          <li>mgrs 1.3.5 <a href="https://pypi.python.org/pypi/mgrs">https://pypi.python.org/pypi/mgrs</a>. Enables geographical coordinate convertion between metric and geodesic, the program requiers plpythonu installation</li>
+          <li>mgrs 1.3.5 <a href="https://pypi.python.org/pypi/mgrs">https://pypi.python.org/pypi/mgrs</a>. Enables geographical coordinate convertion between metric and geodesic, the program requires plpythonu installation</li>
           <li>dblink <a href="https://www.postgresql.org/docs/10/static/dblink.html">https://www.postgresql.org/docs/10/static/dblink.html</a>. enables database connectivity across palttform.</li>
+          <li>tablefunc <a href="https://www.postgresql.org/docs/9.5/static/tablefunc.html">https://www.postgresql.org/docs/9.5/static/tablefunc.html</a>. enables cross/pivot table function.</li> 
       </ul>
       <h4>NaTron trigger functions</h4>
       <ul>
@@ -25,6 +26,7 @@ NaTron is a web driven geo-database application holding and managing ecological 
           <li>natron_get_mgrs_from_utm. python procedural function converting utm coordinates to mgrs coordinates.</li>
           <li>natron_get_verbatim_coordinate_system. python procedural function determining the coordinate based on a well known gps format. supported format are mgrs, utm and geodesic.</li>
           <li>median. PL/pgSQL functional aggregate that calculate the median.</li>
+          <li>natron_make_pivotcode. PL/pgSQL procedural function which Returns a cross/pivot table sql string.</li>
       </ul>
   <h3>Application server</h3> Windows server 2016 64-bit operating system  
       <ul>
