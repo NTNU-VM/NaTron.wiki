@@ -1,6 +1,6 @@
 <h1>NaTron</h1>
 
-NaTron is a web driven geo-database application holding and managing ecological data collection for the Natural History museum of Trondheim at NTNU-VM. <a href="https://natron.vm.ntnu.no/datacollection/" target="application">https://natron.vm.ntnu.no/datacollection/</a>.
+NaTron is a web driven relational geo-database application holding and managing ecological data collection for the Natural History museum of Trondheim at NTNU-VM. <a href="https://natron.vm.ntnu.no/datacollection/" target="application">https://natron.vm.ntnu.no/datacollection/</a>.<br/>Procedural data exchange is established to share data with <a href="https://www.gbif.org/publisher/a8144f37-5ff7-4137-9400-94b5b2ea4ec4" target="_blank">GBIF</a> using <a href="https://www.gbif.org/ipt" target="_blank">IPT</a> service at <a href="https://gbif.vm.ntnu.no/ipt/" target="_blank">VM-NTNU IPT</a>.
 
 <h2>Plattform and program installation</h2>
   <h3>Database server</h3>Ubuntu 16.04.3 LTS (GNU/Linux 4.4.0-101-generic x86_64)
@@ -15,6 +15,27 @@ NaTron is a web driven geo-database application holding and managing ecological 
           <li>dblink <a href="https://www.postgresql.org/docs/10/static/dblink.html">https://www.postgresql.org/docs/10/static/dblink.html</a>. enables database connectivity across palttform.</li>
           <li>tablefunc <a href="https://www.postgresql.org/docs/9.5/static/tablefunc.html">https://www.postgresql.org/docs/9.5/static/tablefunc.html</a>. enables cross/pivot table function.</li> 
       </ul>
+    <h4>Schemas</h4>
+        Tables, views and functions are organised and structured into 5 shemas. See <a href="https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/">https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/</a> for interactive database diagram.
+        <h5>data schema</h5>
+            This schema holdes the primary data tables and procedural functions that are proper to the data integrity and functionality. See both "NaTron trigger functions" and "Natron functions".
+        <h5>geo schema</h5>
+            This schema holdes the secondary tables providing the primary data with geographical information. The geographical information comprehend both vectors (water cours, water body, catchment, administrative division, place names) and raster data (elevation at 25m2 and 1km2).
+        <h5>lib schema</h5>
+            This schema holdes the secondary/meta data tables providing and administrering the primary data with ontological and hierarchical register. 
+        <h5>temp schema</h5>
+            This schema is the database working schema for processing and manipulating data.
+        <h5>public schema</h5>
+            This schema holdes data tables and views that can be shared to the public as well as functions that are installed by the extensions.
+    <h4>Views</h4>
+    <ul>
+        <li>event_view. the view renders data to serve the the GBIF data exchange as a DwC Archive format (events, occurrence extension and mof(measurement of facts) extension).</li>
+        <li>identification_view. the view renders taxonomical identification data to be attached to the "occurrence_view"</li>
+        <li>occurrence_view. the view renders data to serve the the GBIF data exchange as a simple DwC format or as an occurrence extension in a DwC Archive. the view depends on the identification_view.</li>
+        <li>mof_extension_view. the view renders data to serve the GBIF data exchange as a DwC Archive format.</li>
+        <li>recursive_administrative_view. The view renders administrative division names in a hierarchical matter using parent key as a dependency to the primary key.</li>
+        <li>recursive_artsnavnebasen_view. The view renders scientific names in a hierarchical matter using parent key as a dependency to the primary key.</li>
+    </ul>
       <h4>NaTron trigger functions</h4>
       <ul>
           <li>consolidate_data. PL/pgSQL procedural function which is triggered at record edition, the function processes and ensures data quality through editing rules. The function invokes procedural functions deployed in plpython.</li>
