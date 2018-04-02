@@ -42,7 +42,7 @@ NaTron is a web driven relational geo-database application holding and managing 
     </ul>
       <h4>NaTron trigger functions</h4>
       <ul>
-          <li>consolidate_data. PL/pgSQL procedural function which is triggered at record edition, the function processes and ensures data quality through editing rules. The function invokes procedural functions deployed in plpython.</li>
+          <li>consolidate_data. PL/pgSQL procedural function which is triggered at record edition, the function processes and ensures data quality through editing rules. The function invokes procedural functions deployed in plpython and in PL/pgSQL.</li>
       </ul>
       <h4>Natron functions</h4>
       <ul>
@@ -50,6 +50,8 @@ NaTron is a web driven relational geo-database application holding and managing 
           <li>natron_get_mgrs. python procedural function converting geodesic coordinates as latitude and longitude decimal to the metric mgrs coordinates.</li>
           <li>natron_get_mgrs_from_utm. python procedural function converting utm coordinates to mgrs coordinates.</li>
           <li>natron_get_verbatim_coordinate_system. python procedural function determining the coordinate based on a well known gps format. supported format are mgrs, utm and geodesic.</li>
+          <li>natron_get_degree_distance. PL/pgSQL procedural function converting a distance in meter to degree.</li>
+          <li>natron_get_meter_distance. PL/pgSQL procedural function converting a distance in degree to meter.</li>
           <li>median. PL/pgSQL functional aggregate that calculate the median.</li>
           <li>natron_make_pivotcode. PL/pgSQL procedural function which Returns a cross/pivot table sql string.</li>
       </ul>
