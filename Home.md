@@ -16,16 +16,20 @@ NaTron is a web driven relational geo-database application holding and managing 
           <li>tablefunc <a href="https://www.postgresql.org/docs/9.5/static/tablefunc.html">https://www.postgresql.org/docs/9.5/static/tablefunc.html</a>. enables cross/pivot table function.</li> 
       </ul>
     <h4>Schemas</h4>
-        Tables, views and functions are organised and structured into 5 shemas. See <a href="https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/">https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/</a> for interactive database diagram.
-        <h5>data schema</h5>
-            This schema holdes the primary data tables and procedural functions that are proper to the data integrity and functionality. See both "NaTron trigger functions" and "Natron functions".
-        <h5>geo schema</h5>
+        Tables, views and functions are organised and structured into 7 shemas (data, eco, tel, geo, lib, temp and public). See <a href="https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/">https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/</a> for interactive database diagram.
+        <h5>data</h5>
+            This schema holdes the primary data tables and procedural functions that are proper to the data integrity and database functionality. See both "NaTron trigger functions" and "Natron functions".
+        <h5>eco</h5>
+            This schema holdes the primary abiotic data tables related to a location. 
+        <h5>tel</h5>
+            This schema holdes the primary machin recorded data table related to an occurrence. 
+        <h5>geo</h5>
             This schema holdes the secondary tables providing the primary data with geographical information. The geographical information comprehend both vectors (water cours, water body, catchment, administrative division, place names) and raster data (elevation at 25m2 and 1km2).
-        <h5>lib schema</h5>
+        <h5>lib</h5>
             This schema holdes the secondary/meta data tables providing and administrering the primary data with ontological and hierarchical register. 
-        <h5>temp schema</h5>
+        <h5>temp</h5>
             This schema is the database working schema for processing and manipulating data.
-        <h5>public schema</h5>
+        <h5>public</h5>
             This schema holdes data tables and views that can be shared to the public as well as functions that are installed by the extensions.
     <h4>Views</h4>
     <ul>
@@ -33,7 +37,7 @@ NaTron is a web driven relational geo-database application holding and managing 
         <li>identification_view. the view renders taxonomical identification data to be attached to the "occurrence_view"</li>
         <li>occurrence_view. the view renders data to serve the the GBIF data exchange as a simple DwC format or as an occurrence extension in a DwC Archive. the view depends on the identification_view.</li>
         <li>mof_extension_view. the view renders data to serve the GBIF data exchange as a DwC Archive format.</li>
-        <li>recursive_administrative_view. The view renders administrative division names in a hierarchical matter using parent key as a dependency to the primary key.</li>
+        <li><a href="https://github.com/NTNU-VM/NaTron/blob/master/Recursive%20views%20(Administrative%20division%20names">recursive_administrative_view</a>. The view renders administrative division names in a hierarchical matter using parent key as a dependency to the primary key.</li>
         <li>recursive_artsnavnebasen_view. The view renders scientific names in a hierarchical matter using parent key as a dependency to the primary key.</li>
     </ul>
       <h4>NaTron trigger functions</h4>
