@@ -18,7 +18,7 @@ NaTron is a web driven relational geo-database application holding and managing 
     <h4>Schemas</h4>
         Tables, views and functions are organised and structured into 7 shemas (data, eco, tel, geo, lib, temp and public). See <a href="https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/">https://natron.vm.ntnu.no/DataCollection/dbDocumentation/rdbms/</a> for interactive database diagram.
         <h5>data</h5>
-            This schema holdes the primary data tables and procedural functions that are proper to the data integrity and database functionality. See both "NaTron trigger functions" and "Natron functions".
+            This schema holdes the primary data tables and procedural functions that are proper to the data integrity and database functionality. See both <a href="https://github.com/NTNU-VM/NaTron/wiki#NaTron-trigger-functions">"NaTron trigger functions"</a> and "Natron functions".
         <h5>eco</h5>
             This schema holdes the primary abiotic data tables related to a location. 
         <h5>tel</h5>
