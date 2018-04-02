@@ -37,7 +37,7 @@ NaTron is a web driven relational geo-database application holding and managing 
         <li>identification_view. the view renders taxonomical identification data to be attached to the "occurrence_view"</li>
         <li>occurrence_view. the view renders data to serve the the GBIF data exchange as a simple DwC format or as an occurrence extension in a DwC Archive. the view depends on the identification_view.</li>
         <li>mof_extension_view. the view renders data to serve the GBIF data exchange as a DwC Archive format.</li>
-        <li><a href="https://github.com/NTNU-VM/NaTron/blob/master/Recursive%20views%20(Administrative%20division%20names)">recursive_administrative_view</a>. The view renders administrative division names in a hierarchical matter using parent key as a dependency to the primary key.</li>
+        <li><a href="https://github.com/NTNU-VM/NaTron/blob/master/Recursive%20views:%20Administrative%20division%20names">recursive_administrative_view</a>. The view renders administrative division names in a hierarchical matter using parent key as a dependency to the primary key.</li>
         <li>recursive_artsnavnebasen_view. The view renders scientific names in a hierarchical matter using parent key as a dependency to the primary key.</li>
     </ul>
       <h4>NaTron trigger functions</h4>
