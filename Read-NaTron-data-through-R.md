@@ -1,7 +1,3 @@
-Anders G. Finstad
-
-**Date:** 2018-04-18
-
 This document gives a quick how-to introduction to access and read data from the NaTron database from R and focus is on using the [dplyr](https://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html) and [tidyr](ftp://cran.r-project.org/pub/R/web/packages/tidyr/vignettes/tidy-data.html) packages for database connection, data retrieval and structuring. Alternatives for connecting to a postgresSQL database are [RPostgreSQL](https://cran.r-project.org/web/packages/RPostgreSQL/index.html) or the [Rpostgres](https://github.com/rstats-db/RPostgres). 
 
 For interacting with spatial layers of the database (PostGIS layers) use [postGIStools](https://cran.r-project.org/web/packages/postGIStools/vignettes/postGIStools-vignette.html) or [rpostgisLT](https://cran.r-project.org/web/packages/rpostgisLT/index.html).
