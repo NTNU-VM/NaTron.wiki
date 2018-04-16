@@ -1,6 +1,6 @@
 <h1>NaTron</h1>
 
-NaTron is a web driven relational geo-database application holding and managing ecological data collection for the Natural History museum of Trondheim at NTNU-VM. <a href="https://natron.vm.ntnu.no/datacollection/" target="application">https://natron.vm.ntnu.no/datacollection/</a>.<br/>Procedural data exchange is established to share data with <a href="https://www.gbif.org/publisher/a8144f37-5ff7-4137-9400-94b5b2ea4ec4" target="_blank">GBIF</a> using <a href="https://www.gbif.org/ipt" target="_blank">IPT</a> service at <a href="https://gbif.vm.ntnu.no/ipt/" target="_blank">VM-NTNU IPT</a>.
+NaTron is a relational geo-database application holding and managing ecological data collections for the Department of Natural History, NTNU University Museum. <a href="https://natron.vm.ntnu.no/datacollection/" target="application">https://natron.vm.ntnu.no/datacollection/</a>.<br/>Procedural data exchange is established to share data with <a href="https://www.gbif.org/publisher/a8144f37-5ff7-4137-9400-94b5b2ea4ec4" target="_blank">GBIF</a> using <a href="https://www.gbif.org/ipt" target="_blank">IPT</a> service at <a href="https://gbif.vm.ntnu.no/ipt/" target="_blank">VM-NTNU IPT</a>.
 
 <h2>Plattform and program installation</h2>
   <h3>Database server</h3>Ubuntu 16.04.3 LTS (GNU/Linux 4.4.0-101-generic x86_64)
