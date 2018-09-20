@@ -63,6 +63,8 @@ NaTron is a relational geo-database application holding and managing ecological 
           <li>ODBC <a href="https://odbc.postgresql.org/">https://odbc.postgresql.org/</a>. Enables database access on postgresql.</li>
           <li>Npgsql <a href="http://www.npgsql.org/doc/connection-string-parameters.html">http://www.npgsql.org/doc/connection-string-parameters.html</a>. Enables procedural SQL for postgresql database on a .NET 4.5 plattform.</li>
           <li>Google map api <a href="https://developers.google.com/maps/">https://developers.google.com/maps/</a>. Enables client mapping and simple geometry process on a web page.</li>
+          <li>messagingtoolkit-qrcode <a href="http://platform.twit88.com/projects/mt-qrcode">http://platform.twit88.com/projects/mt-qrcode</a>. Enables QRcode creator, the program must be installed with the "NuGet" installer for Visual Studio at <a href="https://www.nuget.org/downloads">https://www.nuget.org/downloads</a>.</li>
+          <li>Select.HtmlToPdf.NetCore <a href="https://selectpdf.com/community-edition/">https://selectpdf.com/community-edition/</a>. Enables a .NET web page to be printed or saved as pdf, the program must be installed with the "NuGet" installer for Visual Studio at <a href="https://www.nuget.org/downloads">https://www.nuget.org/downloads</a>.</li>
       </ul>
 <h2>Programming languages</h2>
     <ul>
