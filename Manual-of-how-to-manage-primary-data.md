@@ -8,7 +8,7 @@ Norwegian University of Science and Technology\
 University Museum\
 The Department of Natural History
 
-![image]{width=250px}(http://folk.ntnu.no/ranke/manual/figures/logo_ntnu_eng_svart.png)
+![image](http://folk.ntnu.no/ranke/manual/figures/logo_ntnu_eng_svart.png)
 
 Description {#description .unnumbered}
 ===========
