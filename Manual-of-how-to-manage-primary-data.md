@@ -8,7 +8,7 @@ Norwegian University of Science and Technology\
 University Museum\
 The Department of Natural History
 
-![image](figures/logo_ntnu_eng_svart.png)
+![image](http://folk.ntnu.no/ranke/manual/figures/logo_ntnu_eng_svart.png)
 
 Description {#description .unnumbered}
 ===========
@@ -25,7 +25,7 @@ December 2018 *Peter S. Ranke and Marc Daverdin*
 Login {#login .unnumbered}
 =====
 
-[login]
+![image](http://folk.ntnu.no/ranke/manual/figures/login.jpg)
 
 Search occurrences {#search-occurrences .unnumbered}
 ==================
