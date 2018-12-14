@@ -8,7 +8,7 @@ Norwegian University of Science and Technology\
 University Museum\
 The Department of Natural History
 
-![image](http://folk.ntnu.no/ranke/manual/figures/logo_ntnu_eng_svart.png)
+![image](http://folk.ntnu.no/ranke/manual/figures/logo_ntnu_eng_svart.png){width=250px}
 
 Description {#description .unnumbered}
 ===========
@@ -25,7 +25,7 @@ December 2018 *Peter S. Ranke and Marc Daverdin*
 Login {#login .unnumbered}
 =====
 
-![image](http://folk.ntnu.no/ranke/manual/figures/login.jpg)
+![image](http://folk.ntnu.no/ranke/manual/figures/login.png)
 
 Search occurrences {#search-occurrences .unnumbered}
 ==================
@@ -33,7 +33,7 @@ Search occurrences {#search-occurrences .unnumbered}
 To the search occurrences within the data collection go to the
 ’Search’-tab (Figure [search~d~ata]).
 
-[search~d~ata]
+![image](http://folk.ntnu.no/ranke/manual/figures/search_data.png)
 
 Find datasets {#find-datasets .unnumbered}
 =============
@@ -47,9 +47,9 @@ site has search functionality; seach among dataset name, holder and
 collections. You are also able to sort this overview. Select preferred
 dataset to get a full overview.
 
-[search~d~atasets]
+![image](http://folk.ntnu.no/ranke/manual/figures/search_datasets.png)
 
-[search~d~atasets2~a~utocomp]
+![image](http://folk.ntnu.no/ranke/manual/figures/search_datasets2_autocomp.png)
 
 Filter my contributions {#filter-my-contributions .unnumbered}
 -----------------------
@@ -57,7 +57,7 @@ Filter my contributions {#filter-my-contributions .unnumbered}
 To easily access your own contributions, use the tick-box in the search
 site.
 
-[my~c~ontrib]
+![image](http://folk.ntnu.no/ranke/manual/figures/my_contrib.png)
 
 Manage datasets {#manage-datasets .unnumbered}
 ===============
@@ -68,7 +68,7 @@ brief text describing the data (meta-data). To add information to a
 dataset push ’change current dataset’ (located within the red box A).
 Red box B indicates buttons need for manuveouring between datasets.
 
-[Budal~o~verview2]
+![image](http://folk.ntnu.no/ranke/manual/figures/Budal_overview2.png)
 
 Edit description {#edit-description .unnumbered}
 ----------------
@@ -81,7 +81,7 @@ dataset can be changed. In the ’Description’-box give a general
 description of the dataset. What was done, where was it done, when was
 it done, etc.
 
-[Budal~o~verview2~c~hange1~d~esc]
+![image](http://folk.ntnu.no/ranke/manual/figures/Budal_overview2_change_desc.png)
 
 Add rights holder data {#add-rights-holder-data .unnumbered}
 ----------------------
@@ -95,7 +95,7 @@ dropdown list. Then select a role (reader, writer or admin) and function
 (typically researcher or field assistant). Finally, select a given
 datatype that rights holder will be assigned to.
 
-[Budal~o~verview4~r~ightsholder]
+![image](http://folk.ntnu.no/ranke/manual/figures/Budal_overview4_rightsholder.png)
 
 Add documentation and data sources {#add-documentation-and-data-sources .unnumbered}
 ----------------------------------
@@ -115,7 +115,7 @@ Select the file from your computer (if digital), skip this step if
 documentation is analogue. Original file name will be automatically
 filled in.
 
-[Budal~o~verview5~u~ploadfile]
+![image](http://folk.ntnu.no/ranke/manual/figures/Budal_overview5_uploadfile.png)
 
 Further information {#further-information .unnumbered}
 ===================
