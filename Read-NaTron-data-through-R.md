@@ -75,11 +75,31 @@ Note that you can also use SQL directly. However, note that you would need to tr
 ``` r
 events <- tbl(natron_db,sql("select * from event_view where \"datasetName\" = '10-års vernedevassdrag'")
 events_local <- collect(events)
+```
+## Examples 
 
-## disconnect
-dbDisconnect(natron_db$con)
+### List datasets with datasetID
+``` r
+datasets_in_natron <- tbl(natron_db,"event_view_intra_vm") %>%
+  dplyr::select(datasetName,datasetID) %>%
+  distinct() %>%
+  collect()
 ```
 
+### Download all data for a specific dataset and join event and occurrences
+``` r
+## Download event and occurrence table
+events_urbanecol <- tbl(natron_db,"event_view_intra_vm") %>% 
+  filter(datasetID=="2dd201ea-0f78-4223-aacc-7fe78e175ad1") %>%
+  collect()
+
+occurrence_urbanecol <- tbl(natron_db,"occurrence_view_intra_vm") %>% 
+  filter(datasetID=="2dd201ea-0f78-4223-aacc-7fe78e175ad1") %>%
+  collect()
+
+## join occurrence and event table
+data_urban_ecol <- left_join(occurrence_urbanecol,events_urbanecol) 
+```
 ### Spatial data [in progress]
 Using postGIStools to download spatial parts of the database directly as a spatial data frame type from the sp package. Note that this package needs the RPostgreSQL package to set up a connection. 
 
@@ -101,4 +121,3 @@ con<- dbConnect(drv,dbname="natron",
 #class(rs)
 ```
 
-### Examples [in progress]
