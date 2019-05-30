@@ -8,7 +8,7 @@ Usage assumes that you are briefly familiar with the structure and content of th
 
 ### Create db connection.
 
-First you need to create a connection to the database. Here, this is done by the src\_postgres command from dplyr. The command takes as input the server address at which the database is located (host), database name (dbname), username and password. Please also note that you should **never store passwords in scripts** that at some points in the future may be shared with other (i.e. in most but a few instances). Here, we use a an integrated popup function in R studio. 
+First you need to create a connection to the database. Here, this is done by the src\_postgres command from dplyr. The command takes as input the server address at which the database is located (host), database name (dbname), username and password. Please also note that you should **never store passwords inside scripts**. Below, we use a an integrated popup function in R studio so that we don't have to write the psw into the script in plaintext. 
 
 ``` r
 # creating db connection object
@@ -17,7 +17,8 @@ library(dbplyr)
 natron_db <- src_postgres(host="vm-srv-zootron.vm.ntnu.no", # NB server adress may change soon to natron
                         dbname="natron", 
                         user=rstudioapi::askForPassword("Please enter your user"),
-                        password=rstudioapi::askForPassword("Please enter your psw")
+                        password=rstudioapi::askForPassword("Please enter your psw"),
+                        options="-c search_path=public"
                         )
 ```
 
@@ -35,17 +36,29 @@ dbDisconnect(natron_db$con)
 # Run if on windows-machine, redundant from Linux (for mac we don't know)
 postgresqlpqExec(nofa_db$con, "SET client_encoding = 'windows-1252'")
 ```
+### Accessing data
+Data accessing is rather straightforward using the dplyr package and the "tbl" command. Please read the [dplyr vignett](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html) for explanation of syntax if you are unfamiliar with this package. Two main points. Firstly you run queries towards the database as you would with any local object loaded in memory. i.e. there is no need for learning any SQL. Secondly, dplyr will not fetch any data before explicitly asked. Hence, you are able to do selects and joins inside the database and only fetch the resulting output for final plotting or analyses for download to your local computer.  
 
-You probably will avoid typing passwords and username into your analyses script this is likely to be circulated. Here is two alternatives.
+``` r
+# Example: Get the event data and filter out a specific dataset.  
+events <- tbl(natron_db,"event_view") %>% filter(datasetName == "10-års vernedevassdrag")
+
+# Fetch the data (the above command will only create an SQL query
+# ready to be sendt to the database). 
+events_local <- collect(events)
+``` 
 
 
 ### Database structure
 
-NaTron is structured along Darwin Core (DwC) classes, and for the main parts largely follows [DwC terms](http://rs.tdwg.org/dwc/terms/). Main tables contains only the globally unique ID of the term (e.g. samplingProtocolID or taxonID) which is a UUID. The textual human readable form is found in lookup tables. You probably instead want to access the data from the pre-compiled [views](http://www.postgresqltutorial.com/postgresql-views/). The main views are
+NaTron is structured along with Darwin Core (DwC) classes, and for the main parts largely follows [DwC terms](http://rs.tdwg.org/dwc/terms/). Main tables contain only the globally unique ID of the term (e.g. samplingProtocolID or taxonID) which is a UUID. The textual human-readable form is found in lookup tables. You probably instead want to access the data from the pre-compiled [views](http://www.postgresqltutorial.com/postgresql-views/). The main public views are
 - **event_view:** Information on the sampling events.
 - **location_view:** Information on locations.
 - **occurrence_view:** Information on the occurrences of organisms.
-- **mof_extention_view:** Holds measurement and facts from events and occurrences. This is stored in a [long format table](https://www.theanalysisfactor.com/wide-and-long-data/). See e.g. [this post](http://www.cookbook-r.com/Manipulating_data/Converting_data_between_wide_and_long_format/) for quick guide to converting between long and wide format in R. 
+- **mof_extention_view:** Holds measurement and facts from events and occurrences. This is stored in a [long format table](https://www.theanalysisfactor.com/wide-and-long-data/). See e.g. [this post](http://www.cookbook-r.com/Manipulating_data/Converting_data_between_wide_and_long_format/) for a quick guide to converting between long and wide format in R. 
+
+Views with non-pubic data (e.g. data within embargo or that have not yet undergone quality control before publishing) are identified with adding the suffix "_intra_vm" (e.g. "event_view_intra_vm"). These are stored inn the data shcema of the database (replace the last line of the connection script with "options="-c search_path=data"). 
+
 
 
 ### Accessing data
