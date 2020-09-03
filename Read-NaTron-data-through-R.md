@@ -14,12 +14,14 @@ First you need to create a connection to the database. Here, this is done by the
 # creating db connection object
 library(dplyr)
 library(dbplyr) 
-natron_db <- src_postgres(host="vm-srv-zootron.vm.ntnu.no", # NB server adress may change soon to natron
-                        dbname="natron", 
-                        user=rstudioapi::askForPassword("Please enter your user"),
-                        password=rstudioapi::askForPassword("Please enter your psw"),
-                        options="-c search_path=public"
-                        )
+library(DBI)
+library(RPostgres)
+natron_db <- DBI::dbConnect(RPostgres::Postgres(), 
+                      host = "vm-srv-zootron.vm.ntnu.no",
+                      dbname="natron", 
+                      options="-c search_path=public",
+                      user = "my username here",
+                      password = rstudioapi::askForPassword("Database password")
 ```
 
 Replace "server\_adress", "username" and "password" with appropriate.
